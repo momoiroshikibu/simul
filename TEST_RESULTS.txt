@@ -1,0 +1,10 @@
+ok  	simul/acceptance	0.098s
+ok  	simul/stages	0.095s
+ok  	simul/selfhost	0.126s
+ok  	simul/governance	0.088s
+ok  	simul/gate	0.085s
+ok  	simul/reconciliation	0.089s
+ok  	simul/conflict	0.089s
+ok  	simul/workflow	0.087s
+ok  	simul/model	0.088s
+ok  	simul/agent	0.094s
