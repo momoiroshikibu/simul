@@ -33,6 +33,9 @@ The most important improvements already made are:
 2. strengthen behavioral acceptance
 3. separate governance static vs learning more clearly
 
+Detailed issue backlog:
+- `docs/IMPLEMENTATION_ISSUES.md`
+
 ## What to avoid
 
 - adding shiny integrations first
